@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Riders</string>
+    <string name="setup_title">Riders App</string>
+    <string name="setup_subtitle">Project Setup Ready</string>
+    <string name="setup_supabase_title">Supabase Database</string>
+    <string name="setup_supabase_configured">Connected via BuildConfig secrets</string>
+    <string name="setup_supabase_missing">Add SUPABASE_URL and SUPABASE_ANON_KEY in AI Studio Secrets</string>
+    <string name="setup_github_actions_title">GitHub Actions CI</string>
+    <string name="setup_github_actions_desc">Workflow ready at .github/workflows/android-build.yml</string>
+    <string name="setup_next_step_hint">Ready for your feature specifications.</string>
+    <string name="cd_app_logo">Riders app emblem</string>
+    <string name="cd_status_icon">Setup status indicator</string>
+</resources>

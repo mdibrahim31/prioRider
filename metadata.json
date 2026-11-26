@@ -1,0 +1,6 @@
+{
+  "name": "Riders",
+  "description": "Android Riders app project setup with Supabase backend integration and GitHub Actions CI build workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
